@@ -41,6 +41,6 @@ If these ever change, search all files for the old value. The form's email and W
 - [ ] Add my real social media links (LinkedIn, TikTok, Instagram, Facebook, YouTube): replace each `"#"` in `SOCIAL_LINKS` at the top of `main.js`
 - [ ] Replace the sample projects with real ones (`portfolio.html` and `index.html`), ideally with real screenshots
 - [ ] Remove the "Sample" tags and the "Real client projects will be added soon" note once real projects are in
-- [ ] Publish the site (Netlify or GitHub Pages) and add the final web address to the README
+- [x] Published on Vercel: https://aqila-digital-portfolio.vercel.app
 - [ ] After publishing, replace `YOUR-SITE-ADDRESS` with the real address in the `og:image` and `twitter:image` tags in the `<head>` of all 5 pages (search for it). Without this, link previews will not show the picture
 - [ ] Optional: add a small site icon (favicon) so the browser tab shows a logo
